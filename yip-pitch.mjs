@@ -19,6 +19,6 @@ $('yipSlideImage').addEventListener('error',()=>{$('yipStatus').textContent='Sli
 document.addEventListener('keydown',event=>{if(event.target.closest('button,a,summary,input,select,textarea'))return;const targets={ArrowLeft:current-1,ArrowRight:current+1,Home:0,End:slides.length-1};if(event.key in targets){event.preventDefault();go(targets[event.key]);}});
 try{
  const response=await fetch('./yip-deck.json');if(!response.ok)throw Error('Deck unavailable');
- const deck=await response.json();if(!Array.isArray(deck.slides)||deck.slides.length!==14)throw Error('Incomplete deck');slides=deck.slides;
+ const deck=await response.json();if(!Array.isArray(deck.slides)||deck.slides.length===0)throw Error('Incomplete deck');slides=deck.slides;
  slides.forEach((slide,i)=>{const option=document.createElement('option');option.value=String(i);option.textContent=`${i+1}. ${slide.title}`;$('yipSelect').append(option);});render();
 }catch{$('yipStatus').textContent='The slide viewer could not load. Open the original YIP PDF using the download link above.';$('yipPrev').disabled=true;$('yipNext').disabled=true;}
