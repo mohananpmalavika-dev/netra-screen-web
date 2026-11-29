@@ -28,7 +28,7 @@
       "image": "deck-slides/slide-4.webp",
       "width": 2064,
       "height": 1161,
-      "text": "Slide - 4: Defining Your Innovation Impact\nProduct Classification: Social Impact Healthcare & Research Software Prototype (Android + Web PWA, ₹0 extra hardware).\nBeneficiaries: Direct first users are ophthalmology researchers; potential future beneficiaries (pending validation) include children, parents, Anganwadis & PHCs.\nPrior Art: Credits GazeCapture, MediaPipe Face Landmarker, EyeTurn, Plusoptix & GoCheck Kids.\nImplementation Precedent: Converts clinician 'follow-the-target' pursuit into an offline quality-gated bilingual phone workflow."
+      "text": "Slide - 4: Defining Your Innovation Impact\nProduct Classification: Social Impact Healthcare & Research Software Prototype (Android + Web PWA, ₹0 extra hardware).\nBeneficiaries: Ophthalmology researchers first; children (2-8y), parents, Anganwadis & schools post-validation.\nPatent Database Search (Google Patents / USPTO): Reviewed US 10,133,091 (PinpointEyes flash Hirschberg), US 9,380,938 (red/corneal reflex), US 2024/0081641, plus GazeCapture & MediaPipe. NETRA-SCREEN separates cleanly via non-flash 4-path smooth pursuit + 3-box pause gate + hidden self-view.\nGlobal Implementation Precedents: Peek Vision (Kenya RCT >2x follow-up; Hyderabad 7,400+ kids local-language insights) & Orbis REACH / WHO SPECS 2030 (Assam teacher task-shifting model)."
     },
     {
       "title": "Criterion 1: Novelty",
@@ -49,7 +49,7 @@
       "image": "deck-slides/slide-7.webp",
       "width": 2064,
       "height": 1161,
-      "text": "Slide - 7: Project Status\n1. Ideation Complete (YIP 9.0 Idea 2024060).\n2. Research Ongoing (benchmarking & clinician protocol review next).\n3. Working Prototypes: Android v0.3.1 (60+ JVM tests) + Live Web PWA v0.5.1 (14 Node + 37 desktop Chromium checks on 22 Nov 2026).\n4. IP Standing: Openly credits Apache-2.0 MediaPipe; original protocol, quality gates & UI by Team MindMesh."
+      "text": "Slide - 7: Project Status & Version History\n1. Ideation & Research: Complete/Ongoing under YIP 9.0 (Idea ID: 2024060).\n2. Development Version History:\n• v0.1: Core 478-pt MediaPipe iris mesh, 4 guided paths, AES-GCM encryption, camera-free presenter.\n• v0.2.0-research (10 Oct 2026): Added 3-Box Setup Inspector (37 JVM), trajectory plots (48 JVM), 180s benchmark & stage print kit.\n• v0.3.0/v0.3.1-research: Hardened session, wipe & export flows; 60+ Android JVM checks passed.\n• Web PWA v0.5.1 (22–29 Nov 2026, SW v70): 14 Node + 37 Chromium checks verified at mindmesh-netra.web.app.\n3. IP & Patent Search: Reviewed US 10,133,091, US 9,380,938 & US 2024/0081641; credits Apache-2.0 MediaPipe."
     },
     {
       "title": "Criterion 3: Usability",
@@ -70,7 +70,7 @@
       "image": "deck-slides/slide-10.webp",
       "width": 2064,
       "height": 1161,
-      "text": "Slide - 10: Competitive Landscape Analysis\nCompares Clinic Photoscreeners (Plusoptix/GoCheck Kids), Mobile Acuity Charts, Academic Research (GazeCapture/EyeTurn), and NETRA-SCREEN.\nDiscovered Niche: Pre-verbal, offline-first, Malayalam/English guided eye-movement observation with ₹0 extra hardware.\nComparison Metrics: Setup time, usable capture rate, supervision burden, and report usefulness—zero unverified superiority claims."
+      "text": "Slide - 10: Competitive Landscape Analysis\nSourced Benchmarks:\n• Clinic Photoscreeners (Spot Vision / Plusoptix S12): ₹3.3–4.85 Lakh INR ($5.5k–$7.5k MSRP; Plusoptix MSRP & IndiaMART distributor quotes).\n• GoCheck Kids & Vision Chart Apps: ~$149–$169/mo SaaS (IAPB / GoCheck Kids portal, PMID 31904429) or ₹0–500 static charts.\n• Academic Gaze Research (GazeCapture CVPR 2016, EyeTurn PMID 33765984): Open research foundations without child EN/ML PWA workflow.\n• NETRA-SCREEN: ₹0 extra hardware, offline Android + Web PWA, EN/ML voice.\nNiche & Alignment + Success Metrics."
     },
     {
       "title": "Product Showcase & Architecture",
@@ -91,7 +91,7 @@
       "image": "deck-slides/slide-13.webp",
       "width": 2064,
       "height": 1161,
-      "text": "Slide - 13: Investment & Support Framework\n1. 3 Budget Test Phones & Rig (Days 1-30): ₹45,000 (or hardware loan) -> 180s FPS/thermal baseline.\n2. Malayalam Optometry & Accessibility Audit (Days 15-45): ₹20,000 -> Signed clinician language audit.\n3. Supervised Usability & Ethics Prep (Days 31-90): ₹35,000 -> Reviewed study protocol & readiness dossier.\n4. Hospital Clinical Comparison (Later): ₹65,000 -> Clinical sensitivity/specificity under IRB.\n5. CDSCO Prep & Pilot Kit (Commercialisation): ₹20,000 -> Regulatory checklist & pilot SOP.\nTotal Indicative: ₹1.85 Lakh provisional; immediate priority is in-kind test phones, expert review sessions & mentorship."
+      "text": "Slide - 13: Investment & Support Framework (Total Indicative: ₹1,85,000)\n1. 3 Budget Test Phones & Rig (Days 1-30): ₹45,000 (24.3%) -> 180s FPS/thermal baseline.\n2. Malayalam Optometry & Accessibility Audit (Days 15-45): ₹20,000 (10.8%) -> Signed clinician language audit.\n3. Supervised Usability & Ethics Prep (Days 31-90): ₹35,000 (18.9%) -> Reviewed study protocol & readiness dossier.\n4. Hospital Clinical Comparison (Months 6-12): ₹65,000 (35.1%) -> Clinical sensitivity/specificity under IRB.\n5. CDSCO Prep & Pilot Kit (Months 12-18): ₹20,000 (10.8%) -> Regulatory checklist & pilot SOP.\nAllocation Split: 54.1% Initial 90-Day Milestone (₹1.00L) + 45.9% Phase 4 Hospital/Pilot Stage (₹0.85L)."
     },
     {
       "title": "Project Schedule Overview",
@@ -112,7 +112,7 @@
       "image": "deck-slides/slide-16.webp",
       "width": 2064,
       "height": 1161,
-      "text": "Slide - 16: Additional Information\nTechnical Specs: 478-pt MediaPipe Iris Mesh, 60+ Android JVM & 51 dated web checks (22 Nov 2026), ~45 MB offline precache.\nRisks & Mitigation: 3-Box auto-pause prevents noisy capture; non-diagnostic guardrails prevent false clearance; camera-free demo works offline.\nPartnerships Ask: 3 representative test phones, 2 ophthalmology protocol reviews, YIP mentorship.\nLive PWA & QR: https://mindmesh-netra.web.app | Demo: /demo.html | Pitch: /yip-pitch.html"
+      "text": "Slide - 16: Additional Information & Scientific References\nTechnical Specs & Mitigations: 478-pt MediaPipe Iris Mesh, ~45 MB offline SW (v72), 60+ Android JVM + 51 dated web tests; 3-box pause gate & camera-free fallback.\nPartnerships Ask: 3 borrowed test phones, 2 ophthalmology protocol reviews, YIP mentorship.\nScientific References:\n1. AAPOS (2022), J AAPOS, PMID: 35066152.\n2. Krafka K et al. (2016), Eye Tracking for Everyone (GazeCapture), IEEE CVPR.\n3. GoCheck Kids (2020, PMID: 31904429) & EyeTurn (2021, BMC Ophthalmol, PMID: 33765984).\n4. Rono HK et al. (2018, Lancet Glob Health) & Morjaria P et al. (2020, eClinicalMedicine).\n5. AIIMS Survey (Indian J Ophthalmol 1:65,221), WHO/IAPB Vision Atlas (450M+), Orbis REACH & SPECS 2030.\nLive QR: https://mindmesh-netra.web.app"
     }
   ]
 }
