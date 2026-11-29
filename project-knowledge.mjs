@@ -1,5 +1,5 @@
 // Curated project facts; unknown clinical and commercial claims stay explicit.
-export const KNOWLEDGE=[
+export const KNOWLEDGE = [
   {
     "id": "overview",
     "q": {
@@ -156,8 +156,8 @@ export const KNOWLEDGE=[
       "ml": "നിക്ഷേപകരോട് എന്താണ് ആവശ്യപ്പെടുന്നത്?"
     },
     "a": {
-      "en": "We seek an ophthalmology research collaborator and a supervised usability partner. The proposed next deliverables are a documented device-performance baseline, a clinician-reviewed study plan and a costed next work package. Funding amount, valuation and investment terms have not been decided. Meet Team MindMesh at the KGDTIS YIP pavilion and agree a follow-up channel in person.",
-      "ml": "നേത്രഗവേഷണ സഹകാരിയെയും മേൽനോട്ടത്തിലുള്ള ഉപയോഗപഠന പങ്കാളിയെയും തേടുന്നു. ഫോൺ പ്രകടന റിപ്പോർട്ട്, വിദഗ്ധൻ അവലോകനം ചെയ്ത പഠന പദ്ധതി, ചെലവ് കണക്ക് എന്നിവയാണ് അടുത്ത ഫലങ്ങൾ. നിക്ഷേപത്തുകയോ മൂല്യനിർണയമോ തീരുമാനിച്ചിട്ടില്ല. YIP പവലിയനിൽ ടീമിനോട് സംസാരിച്ച് തുടർബന്ധം തീരുമാനിക്കാം."
+      "en": "We seek an ophthalmology research collaborator and a supervised usability partner. The proposed next deliverables are a documented device-performance baseline, a clinician-reviewed study plan and a costed next work package. Funding amount, valuation and investment terms have not been decided. Contact Team MindMesh to discuss the YIP 9.0 project and agree the next research milestone.",
+      "ml": "നേത്രഗവേഷണ സഹകാരിയെയും മേൽനോട്ടത്തിലുള്ള ഉപയോഗപഠന പങ്കാളിയെയും തേടുന്നു. ഫോൺ പ്രകടന റിപ്പോർട്ട്, വിദഗ്ധൻ അവലോകനം ചെയ്ത പഠന പദ്ധതി, ചെലവ് കണക്ക് എന്നിവയാണ് അടുത്ത ഫലങ്ങൾ. നിക്ഷേപത്തുകയോ മൂല്യനിർണയമോ തീരുമാനിച്ചിട്ടില്ല. YIP 9.0 പ്രോജക്റ്റിനെക്കുറിച്ച് ടീമിനോട് സംസാരിച്ച് അടുത്ത നടപടി തീരുമാനിക്കാം."
     },
     "terms": [
       "invest",
@@ -231,8 +231,8 @@ export const KNOWLEDGE=[
       "ml": "ആരാണ് ഇത് നിർമ്മിച്ചത്?"
     },
     "a": {
-      "en": "Team MindMesh: Malavika Basanth, Lavanya Vivek Pillai and Devasree P C, mentored by Aswathy P and Smitha D Pillai (8137861234) at TKM Centenary Public School, Kollam. The project is part of YIP 9.0.",
-      "ml": "കൊല്ലം TKM Centenary Public School-ലെ Malavika Basanth, Lavanya Vivek Pillai, Devasree P C എന്നിവരുടെ Team MindMesh ആണ്. മാർഗനിർദേശം Aswathy P & Smitha D Pillai (8137861234). YIP 9.0 പദ്ധതിയുടെ ഭാഗമാണ്."
+      "en": "Team MindMesh: Malavika Basanth, Lavanya Vivek Pillai (+91 91675 42273) and Devasree P C, mentored by Aswathy P at TKM Centenary Public School, Kollam. The project is part of YIP 9.0.",
+      "ml": "കൊല്ലം TKM Centenary Public School-ലെ Malavika Basanth, Lavanya Vivek Pillai (91675 42273), Devasree P C എന്നിവരുടെ Team MindMesh ആണ്. മാർഗനിർദേശം Aswathy P. YIP 9.0 പദ്ധതിയുടെ ഭാഗമാണ്."
     },
     "terms": [
       "team",
@@ -408,8 +408,8 @@ export const KNOWLEDGE=[
       "ml": "ഗവേഷണ സഹകരണത്തിന് എങ്ങനെ സംസാരിക്കാം?"
     },
     "a": {
-      "en": "Meet Team MindMesh at the KGDTIS YIP pavilion or contact Malavika Basanth (+91 90748 19916, malavikabasant@gmail.com), Devasree P C (+91 85475 27058, devasreepc1607@gmail.com), or Project Mentor Smitha D Pillai (+91 81378 61234). You can also watch the 110-second demo video at /demo.html.",
-      "ml": "KGDTIS YIP പവലിയനിൽ Team MindMesh-നെ നേരിൽ കാണാം അല്ലെങ്കിൽ Malavika Basanth (9074819916, malavikabasant@gmail.com), Devasree P C (8547527058, devasreepc1607@gmail.com), പ്രോജക്ട് മെന്റർ Smitha D Pillai (8137861234) എന്നിവരെ ഫോൺ വഴിയോ ഇമെയിൽ വഴിയോ ബന്ധപ്പെടാം."
+      "en": "Meet Team MindMesh through YIP 9.0 or contact Malavika Basanth (+91 90748 19916, malavikabasant@gmail.com) and Devasree P C (+91 85475 27058, devasreepc1607@gmail.com), or Lavanya Vivek Pillai (+91 91675 42273). You can also watch the 53-second demo video at /demo.html.",
+      "ml": "YIP 9.0 പ്രോജക്റ്റിനെക്കുറിച്ച് Malavika Basanth (9074819916, malavikabasant@gmail.com), Devasree P C (8547527058, devasreepc1607@gmail.com) എന്നിവരെയോ Lavanya Vivek Pillai-യെ (91675 42273) ഫോൺ വഴിയോ ബന്ധപ്പെടാം."
     },
     "terms": [
       "contact",
@@ -419,10 +419,6 @@ export const KNOWLEDGE=[
       "phone",
       "call",
       "number",
-      "smitha",
-      "smitha d pillai",
-      "mentor",
-      "aswathy",
       "email",
       "phone number",
       "ബന്ധപ്പെട",
@@ -431,21 +427,21 @@ export const KNOWLEDGE=[
     "source": "investor.html#connect"
   }
 ];
-export const PITCH={
-  "en": "We are Team MindMesh from TKM Centenary Public School, Kollam. NETRA-SCREEN brings guided eye-movement observation to an existing smartphone. Our first user hypothesis is ophthalmology researchers running supervised visual tasks. A participant follows a butterfly, reef fish or focus dot through four paths. The phone estimates eye landmarks locally, checks capture framing and produces an observation report. Camera images are not stored or uploaded. We have built Android and web research prototypes. Our dated engineering receipt documents software checks; real-phone performance and clinical accuracy still need evidence. The camera-free walkthrough shows the experience without creating participant measurements. Our proposed next milestones are a device-performance baseline, research-user interviews and a clinician-reviewed study plan. We seek an ophthalmology research collaborator and a supervised usability partner. A costed next work package will guide a future funding request. Meet us at the YIP pavilion, explore the partner pack and agree one useful next step.",
-  "ml": "കൊല്ലം TKM Centenary Public School-ലെ Team MindMesh ആണ് ഞങ്ങൾ. നിലവിലുള്ള സ്മാർട്ട്ഫോണിലൂടെ നേത്രചലന നിരീക്ഷണത്തിനുള്ള ഗവേഷണ പ്രോട്ടോടൈപ്പാണ് NETRA-SCREEN. മേൽനോട്ടത്തിൽ പഠനം നടത്തുന്ന നേത്രഗവേഷകരാണ് ആദ്യ ഉപയോക്തൃ സാധ്യത. പൂമ്പാറ്റ, മീൻ, പുള്ളി എന്നിവയെ നാല് പാതകളിലൂടെ പിന്തുടരാം. ഫോൺ കണ്ണിന്റെ ലാൻഡ്മാർക്കുകൾ ഉപകരണത്തിൽ തന്നെ നിരീക്ഷിച്ച് റിപ്പോർട്ട് തയ്യാറാക്കും. ക്യാമറ ചിത്രങ്ങൾ സൂക്ഷിക്കുകയോ അപ്‌ലോഡ് ചെയ്യുകയോ ഇല്ല. Android, വെബ് പ്രോട്ടോടൈപ്പുകൾ നിർമ്മിച്ചിട്ടുണ്ട്. തീയതിയുള്ള സോഫ്റ്റ്‌വെയർ പരിശോധനാ രേഖയുണ്ട്; യഥാർത്ഥ ഫോൺ പ്രകടനവും ക്ലിനിക്കൽ കൃത്യതയും ഇനിയും പഠിക്കണം. ക്യാമറയില്ലാത്ത മുൻകാഴ്ച അളവുകൾ സൃഷ്ടിക്കില്ല. ഫോൺ പ്രകടന റിപ്പോർട്ട്, ഗവേഷക അഭിമുഖങ്ങൾ, വിദഗ്ധൻ അവലോകനം ചെയ്ത പഠന പദ്ധതി എന്നിവയാണ് അടുത്ത ലക്ഷ്യങ്ങൾ. നേത്രഗവേഷണ സഹകാരിയെയും മേൽനോട്ടത്തിലുള്ള ഉപയോഗപഠന പങ്കാളിയെയും തേടുന്നു. ചെലവ് കണക്കാക്കിയ ശേഷം നിക്ഷേപ അഭ്യർഥന തീരുമാനിക്കും. YIP പവലിയനിൽ ഞങ്ങളെ കാണാം; പ്രായോഗികമായ ഒരു അടുത്ത നടപടി തീരുമാനിക്കാം."
+export const PITCH = {
+  "en": "We are Team MindMesh from TKM Centenary Public School, Kollam. NETRA-SCREEN brings guided eye-movement observation to an existing smartphone. Our first user hypothesis is ophthalmology researchers running supervised visual tasks. A participant follows a butterfly, reef fish or focus dot through four paths. The phone estimates eye landmarks locally, checks capture framing and produces an observation report. Camera images are not stored or uploaded. We have built Android and web research prototypes. Our dated engineering receipt documents software checks; real-phone performance and clinical accuracy still need evidence. The camera-free walkthrough shows the experience without creating participant measurements. Our proposed next milestones are a device-performance baseline, research-user interviews and a clinician-reviewed study plan. We seek an ophthalmology research collaborator and a supervised usability partner. A costed next work package will guide a future funding request. Explore our YIP 9.0 working model, review the evidence and help us develop the next research milestone.",
+  "ml": "കൊല്ലം TKM Centenary Public School-ലെ Team MindMesh ആണ് ഞങ്ങൾ. നിലവിലുള്ള സ്മാർട്ട്ഫോണിലൂടെ നേത്രചലന നിരീക്ഷണത്തിനുള്ള ഗവേഷണ പ്രോട്ടോടൈപ്പാണ് NETRA-SCREEN. മേൽനോട്ടത്തിൽ പഠനം നടത്തുന്ന നേത്രഗവേഷകരാണ് ആദ്യ ഉപയോക്തൃ സാധ്യത. പൂമ്പാറ്റ, മീൻ, പുള്ളി എന്നിവയെ നാല് പാതകളിലൂടെ പിന്തുടരാം. ഫോൺ കണ്ണിന്റെ ലാൻഡ്മാർക്കുകൾ ഉപകരണത്തിൽ തന്നെ നിരീക്ഷിച്ച് റിപ്പോർട്ട് തയ്യാറാക്കും. ക്യാമറ ചിത്രങ്ങൾ സൂക്ഷിക്കുകയോ അപ്‌ലോഡ് ചെയ്യുകയോ ഇല്ല. Android, വെബ് പ്രോട്ടോടൈപ്പുകൾ നിർമ്മിച്ചിട്ടുണ്ട്. തീയതിയുള്ള സോഫ്റ്റ്‌വെയർ പരിശോധനാ രേഖയുണ്ട്; യഥാർത്ഥ ഫോൺ പ്രകടനവും ക്ലിനിക്കൽ കൃത്യതയും ഇനിയും പഠിക്കണം. ക്യാമറയില്ലാത്ത മുൻകാഴ്ച അളവുകൾ സൃഷ്ടിക്കില്ല. ഫോൺ പ്രകടന റിപ്പോർട്ട്, ഗവേഷക അഭിമുഖങ്ങൾ, വിദഗ്ധൻ അവലോകനം ചെയ്ത പഠന പദ്ധതി എന്നിവയാണ് അടുത്ത ലക്ഷ്യങ്ങൾ. നേത്രഗവേഷണ സഹകാരിയെയും മേൽനോട്ടത്തിലുള്ള ഉപയോഗപഠന പങ്കാളിയെയും തേടുന്നു. ചെലവ് കണക്കാക്കിയ ശേഷം നിക്ഷേപ അഭ്യർഥന തീരുമാനിക്കും. YIP 9.0 മാതൃകയും തെളിവുകളും പരിശോധിച്ച് അടുത്ത ഗവേഷണഘട്ടത്തിന് സഹകരിക്കാം."
 };
-export function answerQuestion(question,language='en'){
- const lang=language==='ml'?'ml':'en',q=String(question).toLowerCase().normalize('NFKC').replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();
- let best=null,score=0;
- for(const item of KNOWLEDGE){
-  let value=0;for(const term of item.terms){const normal=term.toLowerCase();if(q.includes(normal))value+=normal.includes(' ')?6:normal.length>5?3:2;}
-  if(q===item.q[lang].toLowerCase().replace(/[^\p{L}\p{N}\s]/gu,'').trim())value+=10;
-  if(value>score){score=value;best=item;}
- }
- // Clinical and quantified claims take priority over a generic project keyword.
- if(/diagnos|squint|disease|my child|my eye|രോഗ|ചികിത്സ/.test(q))best=KNOWLEDGE.find(t=>t.id==='clinical');
- else if(/accur|sensitivity|specificity|കൃത്യത/.test(q))best=KNOWLEDGE.find(t=>t.id==='accuracy');
- if(!best)return {id:'unknown',text:lang==='ml'?'ഈ ചോദ്യത്തിന് പരിശോധിച്ച project രേഖകളിൽ മറുപടി ലഭ്യമല്ല. Team MindMesh-നോട് നേരിട്ട് ചോദിക്കൂ. താഴെയുള്ള വിഷയങ്ങളും ചോദിക്കാം.':'That answer is not in the verified project materials. Please ask Team MindMesh directly. I can explain the prototype, privacy, validation, business assumptions and partnership ask.',source:null};
- return {id:best.id,text:best.a[lang],source:best.source};
+export function answerQuestion(question, language = 'en') {
+  const lang = language === 'ml' ? 'ml' : 'en', q = String(question).toLowerCase().normalize('NFKC').replace(/[^\p{L}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
+  let best = null, score = 0;
+  for (const item of KNOWLEDGE) {
+    let value = 0; for (const term of item.terms) { const normal = term.toLowerCase(); if (q.includes(normal)) value += normal.includes(' ') ? 6 : normal.length > 5 ? 3 : 2; }
+    if (q === item.q[lang].toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, '').trim()) value += 10;
+    if (value > score) { score = value; best = item; }
+  }
+  // Clinical and quantified claims take priority over a generic project keyword.
+  if (/diagnos|squint|disease|my child|my eye|രോഗ|ചികിത്സ/.test(q)) best = KNOWLEDGE.find(t => t.id === 'clinical');
+  else if (/accur|sensitivity|specificity|കൃത്യത/.test(q)) best = KNOWLEDGE.find(t => t.id === 'accuracy');
+  if (!best) return { id: 'unknown', text: lang === 'ml' ? 'ഈ ചോദ്യത്തിന് പരിശോധിച്ച project രേഖകളിൽ മറുപടി ലഭ്യമല്ല. Team MindMesh-നോട് നേരിട്ട് ചോദിക്കൂ. താഴെയുള്ള വിഷയങ്ങളും ചോദിക്കാം.' : 'That answer is not in the verified project materials. Please ask Team MindMesh directly. I can explain the prototype, privacy, validation, business assumptions and partnership ask.', source: null };
+  return { id: best.id, text: best.a[lang], source: best.source };
 }

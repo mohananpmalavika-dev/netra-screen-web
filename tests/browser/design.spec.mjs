@@ -15,10 +15,10 @@ test('YIP research stays home, checked consent never auto-starts camera, present
   const errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.addInitScript(()=>{window.cameraRequests=0;navigator.mediaDevices.getUserMedia=()=>{window.cameraRequests++;return Promise.reject(new Error('Unexpected camera start'));};});
   for(const route of ['/','/index.html','/tracking.html']){
-    await page.goto(route);await expect(page.locator('h1')).toContainText('Earlier attention to');await expect(page.locator('.hero-badge')).toContainText('OUR PURPOSE');await expect(page.locator('#consentCheckbox')).toBeChecked();await expect(page.locator('#btnStartLive')).toBeVisible();expect(await page.evaluate(()=>window.cameraRequests)).toBe(0);
+    await page.goto(route);await expect(page.locator('h1')).toContainText('A playful path to');await expect(page.locator('.hero-badge')).toContainText('YIP 9.0');await expect(page.locator('#consentCheckbox')).toBeChecked();await expect(page.locator('#btnStartLive')).toBeVisible();expect(await page.evaluate(()=>window.cameraRequests)).toBe(0);
   }
   await page.locator('[data-comp="fish"]').focus();await page.keyboard.press('Enter');await expect(page.locator('[data-comp="fish"]')).toHaveAttribute('aria-pressed','true');
-  await page.locator('#btnNavPresentation').click();await expect(page).toHaveURL(/presentation.html$/);await expect(page.locator('h1')).toContainText('Investor overview');await expect(page.locator('body')).toContainText(/clinical accuracy/i);
+  await page.locator('#btnNavPresentation').click();await expect(page).toHaveURL(/presentation.html$/);await expect(page.locator('h1')).toContainText('YIP 9.0 overview');await expect(page.locator('body')).toContainText(/clinical accuracy/i);
   const pdf=await page.request.get('/docs/NETRA_SCREEN_MindMesh.pdf');expect(pdf.status()).toBe(200);expect(pdf.headers()['content-type']).toBe('application/pdf');
   await page.locator('#presentationLang').click();await expect(page.locator('html')).toHaveAttribute('lang','ml');await expect(page.locator('h1')).toContainText('ഗവേഷണവും');
   await page.goto('/index.html');await expect(page.locator('#btnNavOtherTests .deck-btn-text')).toHaveText('Eye rest');await page.locator('#btnNavOtherTests').click();await expect(page).toHaveURL(/eye-tests.html$/);await expect(page.locator('h1')).toHaveText('Take a short rest for your eyes');await expect(page.locator('.activity-card')).toHaveCount(3);
@@ -36,7 +36,7 @@ test('redesign fits desktop and phone in both languages; setup and reports remai
     await page.goto('/presentation.html');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:`test-results/yip-presentation-${width}.png`,fullPage:true});
   }
   await page.setViewportSize({width:1440,height:1100});await page.goto('/index.html');await page.clock.install({time:new Date('2026-11-22T00:00:00Z')});await page.clock.pauseAt(new Date('2026-11-22T00:01:00Z'));await page.locator('#btnStartDemo').click();await page.locator('#btnFocusReady').click();await page.screenshot({path:'test-results/yip-capture.png'});await page.clock.runFor(33500);await expect(page.locator('#viewReport')).toHaveClass(/active-view/);await page.screenshot({path:'test-results/yip-report.png',fullPage:true});await expect(page.locator('#metricCorrelation')).toHaveText('Unavailable');
-  await page.locator('#btnRestartSession').click();await expect(page.locator('.hero-badge')).toContainText('OUR PURPOSE');
+  await page.locator('#btnRestartSession').click();await expect(page.locator('.hero-badge')).toContainText('YIP 9.0');
 });
 test('dark design stays readable on small phones and prints a light report',async({page})=>{
   test.setTimeout(120000);

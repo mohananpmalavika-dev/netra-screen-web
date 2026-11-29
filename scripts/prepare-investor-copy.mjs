@@ -51,7 +51,7 @@ const edits={
  61:['TEAM MINDMESH / THE PARTNERSHIP ASK','MINDMESH / സഹകരണത്തിനുള്ള അഭ്യർഥന'],
  62:['Help us establish the next evidence baseline','അടുത്ത തെളിവുകൾ സൃഷ്ടിക്കാൻ സഹകരിക്കാം'],
  63:['We seek an ophthalmology research collaborator and a supervised usability partner. Next deliverables: a documented device-performance baseline and a clinician-reviewed study plan.','നേത്രഗവേഷണ സഹകാരിയെയും മേൽനോട്ടത്തിലുള്ള ഉപയോഗപഠന പങ്കാളിയെയും തേടുന്നു. അടുത്ത ഫലങ്ങൾ: ഫോൺ പ്രകടന റിപ്പോർട്ടും വിദഗ്ധൻ അവലോകനം ചെയ്ത പഠന പദ്ധതിയും.'],
- 64:['Mentor: Aswathy P | TKM Centenary Public School, Kollam | YIP 9.0. Meet the team at the YIP pavilion; agree a follow-up channel in person.','മെന്റർ: Aswathy P | TKM Centenary Public School, കൊല്ലം | YIP 9.0. YIP പവലിയനിൽ ടീമിനെ കാണാം; തുടർബന്ധത്തിനുള്ള മാർഗം നേരിട്ട് തീരുമാനിക്കാം.']
+ 64:['Mentor: Aswathy P | TKM Centenary Public School, Kollam | YIP 9.0. Discuss the YIP 9.0 project with the team and agree a next step.','മെന്റർ: Aswathy P | TKM Centenary Public School, കൊല്ലം | YIP 9.0. YIP 9.0 പ്രോജക്റ്റിനെക്കുറിച്ച് ടീമിനോട് സംസാരിച്ച് അടുത്ത നടപടി തീരുമാനിക്കാം.']
 };
 for(const [key,[en,ml]] of Object.entries(edits))COPY[Number(key)]={en,ml};
 await writeFile('investor-copy.mjs',`// Shared slide copy; rebuild PDFs after changing this file.\nexport const COPY=${JSON.stringify(COPY,null,2)};\n`);
@@ -63,3 +63,6 @@ if(!html.includes('href="investor.html"'))html=html.replace('<nav aria-label="Pr
 html=html.replace('class="pitch-action" href="./index.html#researchSetup">Experience the prototype','class="pitch-action" href="investor.html#connect">Discuss a research partnership');
 await writeFile('presentation.html',html);
 console.log('Updated eight bilingual investor slides.');
+
+// Apply the current YIP 9.0 story after regenerating the shared copy.
+await import("./focus-yip-copy.mjs");

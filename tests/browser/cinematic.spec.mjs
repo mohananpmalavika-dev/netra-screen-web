@@ -9,7 +9,7 @@ test('original interactive eyes explain the product without opening a camera',as
 });
 test('reduced motion retains the original eyes and camera-free walkthrough',async({page})=>{
  await page.emulateMedia({reducedMotion:'reduce'});await page.goto('/');
- await expect(page.locator('.optical-hero')).toBeVisible();await expect(page.locator('h1')).toContainText('Earlier attention to');
+ await expect(page.locator('.optical-hero')).toBeVisible();await expect(page.locator('h1')).toContainText('A playful path to');
  await page.locator('[data-launch-preview]').click();await expect(page.locator('#viewReady')).toHaveClass(/active-view/);await expect(page.locator('.guide-launcher')).not.toBeVisible();
 });
 

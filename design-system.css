@@ -153,3 +153,24 @@
   .signature-system .signature-close :is(h2,.team-names) { color: #38271f!important; }
   .signature-system .signature-close .pitch-action { background: #754632!important; color: #fff5eb!important; }
 }
+
+/* YIP 9.0 project review: compact evidence-led reading path. */
+.yip-review{max-width:1200px;margin:2.5rem auto;padding:clamp(1.1rem,3vw,2rem);border:1px solid #806c5966;border-radius:20px;background:var(--netra-surface,#2b1e25);scroll-margin-top:10rem}
+.yip-review h2{font-size:clamp(1.6rem,3vw,2.25rem);line-height:1.2;max-width:850px;margin:.7rem 0 1.5rem;color:var(--netra-ink,#f4e9df)}
+.yip-review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.yip-review-grid article{padding:1.2rem;border:1px solid #a1846c55;border-radius:14px;background:#ffffff05;min-width:0}
+.yip-review-grid h3{font-size:1.1rem;margin:0 0 .65rem;color:var(--netra-ink,#f4e9df)}
+.yip-review-grid p{font-size:1rem;line-height:1.65;margin:0;color:var(--netra-muted,#cbbdb5)}
+.yip-review .hero-links{margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.75rem}
+@media(max-width:850px){.yip-review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.yip-review-grid{grid-template-columns:1fr}.yip-review{margin:1.5rem 0}.yip-review .hero-links>a{width:100%;text-align:center}}
+
+.yip-team-details{margin-top:1rem;border-top:1px solid var(--netra-border);padding-top:.75rem}
+.yip-team-details>summary{font-size:1rem;color:var(--netra-accent);cursor:pointer;min-height:44px;padding:.5rem 0}
+.yip-team-details .hero-team-contacts{margin-top:.75rem}
+@media(max-width:560px){
+ .signature-system .top-nav .top-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;width:100%;justify-items:stretch}
+ .signature-system .top-actions :is(.nav-doc-btn,.lang-btn){width:auto;min-width:0;margin:0;white-space:normal;word-break:normal;overflow-wrap:normal;padding:.6rem .35rem;font-size:.875rem;justify-content:center;text-align:center}
+ .signature-system .top-actions #btnInstallApp{white-space:nowrap}
+ .signature-system .top-actions .icon-btn{justify-self:center}
+}

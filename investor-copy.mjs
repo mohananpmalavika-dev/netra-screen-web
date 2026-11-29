@@ -1,8 +1,8 @@
-// Shared slide copy; rebuild PDFs after changing this file.
-export const COPY=[
+// Shared bilingual YIP 9.0 overview copy; rebuild PDFs after changes.
+export const COPY = [
   {
-    "en": "NETRA-SCREEN / RESEARCH PLATFORM",
-    "ml": "NETRA-SCREEN / ഗവേഷണ പ്ലാറ്റ്ഫോം"
+    "en": "NETRA-SCREEN / YIP 9.0",
+    "ml": "NETRA-SCREEN / YIP 9.0"
   },
   {
     "en": "Eye-movement research.<br><em>On your smartphone.</em>",
@@ -13,36 +13,36 @@ export const COPY=[
     "ml": "കുട്ടികളുടെ കണ്ണുകളുടെ ചലനവും ഏകോപനവും പഠിക്കാൻ സാധാരണ സ്മാർട്ട്ഫോൺ ഉപയോഗിക്കുന്ന guided research workflow. Android, വെബ് പ്രോട്ടോടൈപ്പുകൾ ഉണ്ട്; ക്ലിനിക്കൽ കൃത്യതയും കുട്ടികളിലെ സാധുതയും തെളിയിച്ചിട്ടില്ല."
   },
   {
-    "en": "KGDTIS 2026 · YIP Pavilion · 24–25 November · Adlux, Angamaly",
-    "ml": "KGDTIS 2026 · YIP പവലിയൻ · നവംബർ 24–25 · Adlux, അങ്കമാലി"
+    "en": "YIP 9.0 · Team MindMesh · TKM Centenary Public School, Kollam",
+    "ml": "YIP 9.0 · Team MindMesh · TKM Centenary Public School, കൊല്ലം"
   },
   {
-    "en": "THE RESEARCH OPPORTUNITY",
-    "ml": "ഗവേഷണ സാധ്യത"
+    "en": "THE PROBLEM & PURPOSE",
+    "ml": "പ്രശ്നവും ലക്ഷ്യവും"
   },
   {
-    "en": "A practical question.<br>A more accessible starting point.",
-    "ml": "ഒരു പ്രായോഗിക ചോദ്യം.<br>കൂടുതൽ ലഭ്യമായ തുടക്കം."
+    "en": "A familiar phone.<br>A playful research question.",
+    "ml": "പരിചിതമായ ഫോൺ.<br>കളിയിലൂടെ ഒരു ഗവേഷണചോദ്യം."
   },
   {
-    "en": "Children’s eye-coordination concerns motivate this project. Can a familiar smartphone and playful tasks support a more accessible first observation? NETRA brings the research workflow together to investigate that question.",
-    "ml": "കുട്ടികളുടെ കണ്ണുകളുടെ ഏകോപന പ്രശ്നങ്ങളാണ് പ്രോജക്ടിന്റെ പ്രചോദനം. സാധാരണ ഫോണും കളിയുടെ രൂപത്തിലുള്ള ദൃശ്യപാതകളും കൂടുതൽ ലഭ്യമായ പ്രാഥമിക നിരീക്ഷണത്തിന് സഹായിക്കുമോ? ഇത് പഠിക്കാൻ NETRA ഗവേഷണ പ്രവർത്തനക്രമം ഒരുമിപ്പിക്കുന്നു."
+    "en": "Can playful targets on an everyday smartphone make supervised eye-movement observation easier to run and document? This is the question behind our YIP 9.0 prototype.",
+    "ml": "സാധാരണ ഫോണിലെ കളിയുടെ രൂപത്തിലുള്ള ലക്ഷ്യങ്ങൾ മേൽനോട്ടത്തിലുള്ള നേത്രചലന നിരീക്ഷണം എളുപ്പമാക്കുമോ? ഞങ്ങളുടെ YIP 9.0 പ്രോട്ടോടൈപ്പിന്റെ ഗവേഷണചോദ്യം ഇതാണ്."
   },
   {
-    "en": "First user",
-    "ml": "ആദ്യ ഉപയോക്താവ്"
+    "en": "The challenge",
+    "ml": "പ്രശ്നം"
   },
   {
-    "en": "Ophthalmology researchers running supervised visual tasks. User interviews will establish the actual workflow and unmet need.",
-    "ml": "മേൽനോട്ടത്തിൽ ദൃശ്യലക്ഷ്യ പഠനങ്ങൾ നടത്തുന്ന നേത്രഗവേഷകർ. അഭിമുഖങ്ങളിലൂടെ യഥാർത്ഥ ആവശ്യങ്ങൾ അറിയണം."
+    "en": "Young children may struggle to describe eye-coordination concerns or follow text-based instructions. We explore a visual, guided alternative for research observation.",
+    "ml": "കണ്ണുകളുടെ ഏകോപനത്തിലെ ബുദ്ധിമുട്ടുകൾ വിവരിക്കാനും വായിച്ചുള്ള നിർദ്ദേശങ്ങൾ പിന്തുടരാനും കുട്ടിക്ക് പ്രയാസമാകാം. ദൃശ്യലക്ഷ്യങ്ങളിലൂടെ ഗവേഷണ നിരീക്ഷണം എളുപ്പമാക്കാൻ ശ്രമിക്കുന്നു."
   },
   {
-    "en": "Potential buyer",
-    "ml": "വാങ്ങാൻ സാധ്യതയുള്ളവർ"
+    "en": "The first setting",
+    "ml": "ആദ്യ ഉപയോഗസാധ്യത"
   },
   {
-    "en": "A research institution or department. Purchasing authority, budget and willingness to pay remain to be established.",
-    "ml": "ഒരു ഗവേഷണ സ്ഥാപനം അല്ലെങ്കിൽ വിഭാഗം. വാങ്ങാനുള്ള അധികാരം, ബജറ്റ്, വില എന്നിവ പഠിക്കണം."
+    "en": "Supervised research with ophthalmology collaborators. User interviews and device trials will establish the practical requirements.",
+    "ml": "നേത്രഗവേഷകരുടെ സഹകരണത്തോടെയുള്ള മേൽനോട്ടത്തിലുള്ള ഗവേഷണം. അഭിമുഖങ്ങളും ഫോൺ പരീക്ഷണങ്ങളും പ്രായോഗിക ആവശ്യങ്ങൾ വ്യക്തമാക്കും."
   },
   {
     "en": "Longer-term possibility",
@@ -209,44 +209,44 @@ export const COPY=[
     "ml": "ഇത് നിർദേശിക്കുന്ന പദ്ധതിയാണ്. പങ്കാളി, പഠന ആവശ്യങ്ങൾ, ബജറ്റ് എന്നിവ സമയത്തെ ബാധിക്കും. ക്ലിനിക്കൽ സാധുതയ്ക്ക് പ്രത്യേക പഠനം വേണം."
   },
   {
-    "en": "COMMERCIAL DISCOVERY",
-    "ml": "വാണിജ്യ സാധ്യത പഠനം"
+    "en": "OUR CONTRIBUTION & POTENTIAL IMPACT",
+    "ml": "ഞങ്ങളുടെ സംഭാവനയും സാധ്യതയുള്ള പ്രയോജനവും"
   },
   {
-    "en": "A focused first customer.<br>A business model to test.",
-    "ml": "വ്യക്തമായ ആദ്യ ഉപഭോക്തൃ സാധ്യത.<br>പരിശോധിക്കേണ്ട ബിസിനസ് മാതൃക."
+    "en": "Bring the workflow together.<br>Make the next step measurable.",
+    "ml": "പ്രവർത്തനക്രമം ഒന്നിപ്പിക്കാം.<br>അടുത്ത ലക്ഷ്യം അളക്കാം."
   },
   {
-    "en": "Establish the need",
-    "ml": "ആവശ്യം മനസ്സിലാക്കുക"
+    "en": "Protocol + quality checks",
+    "ml": "പാതകളും ഗുണനിലവാര പരിശോധനയും"
   },
   {
-    "en": "Learn how research teams work today. Compare setup time, usable capture, supervision needs and report usefulness.",
-    "ml": "ഗവേഷകർ ഇപ്പോൾ പ്രവർത്തിക്കുന്നത് അറിയുക. തയ്യാറെടുപ്പ് സമയം, ക്യാമറ ഗുണനിലവാരം, മേൽനോട്ടം, റിപ്പോർട്ട് പ്രയോജനം എന്നിവ പഠിക്കുക."
+    "en": "Four target paths, capture-quality pauses and paired-eye trajectory reports turn landmark coordinates into a structured research workflow.",
+    "ml": "നാല് ദൃശ്യപാതകളും ചിത്രഗുണനിലവാര പരിശോധനയും ഇരുകണ്ണുകളുടെ ചലനഗ്രാഫുകളും ചേർന്ന് ക്രമബദ്ധമായ ഗവേഷണ പ്രവർത്തനക്രമം സൃഷ്ടിക്കുന്നു."
   },
   {
-    "en": "Understand the buyer",
-    "ml": "വാങ്ങുന്നവരെ അറിയുക"
+    "en": "Designed for access",
+    "ml": "കൂടുതൽ ലഭ്യതയ്ക്കായി"
   },
   {
-    "en": "Explore institutional software with onboarding and support. Identify the budget owner and delivery costs before setting a price.",
-    "ml": "സ്ഥാപനങ്ങൾക്ക് സോഫ്റ്റ്‌വെയർ, പരിശീലനം, പിന്തുണ എന്നിവ പഠിക്കുക. വിലയ്ക്ക് മുമ്പ് ബജറ്റ് ചുമതലക്കാരനെയും ചെലവിനെയും അറിയണം."
+    "en": "An existing smartphone, English/Malayalam guidance and local processing. Offline web access follows the first successful download; no dedicated tracking accessory is required.",
+    "ml": "നിലവിലുള്ള സ്മാർട്ട്ഫോൺ, മലയാളം/ഇംഗ്ലീഷ് നിർദ്ദേശങ്ങൾ, ഉപകരണത്തിലെ പ്രോസസ്സിംഗ്. വെബിൽ ആദ്യ ഡൗൺലോഡിന് ശേഷം ഓഫ്‌ലൈൻ ഉപയോഗിക്കാം; പ്രത്യേക ട്രാക്കിംഗ് ഉപകരണം ആവശ്യമില്ല."
   },
   {
-    "en": "Earn the next step",
-    "ml": "അടുത്ത ഘട്ടം ഉറപ്പിക്കുക"
+    "en": "Evaluate the value",
+    "ml": "പ്രയോജനം വിലയിരുത്താം"
   },
   {
-    "en": "Seek documented user problems and an agreed research evaluation. Demand, pricing, revenue and a funding amount remain unestablished.",
-    "ml": "രേഖപ്പെടുത്തിയ ആവശ്യങ്ങളും സമ്മതിച്ച ഗവേഷണ വിലയിരുത്തലും തേടുക. ആവശ്യം, വില, വരുമാനം, നിക്ഷേപത്തുക എന്നിവ സ്ഥിരീകരിച്ചിട്ടില്ല."
+    "en": "Measure setup time, usable captures and report usefulness with intended research users. These results will guide refinement and the next study.",
+    "ml": "ഗവേഷകർക്കൊപ്പം സജ്ജീകരണ സമയം, ഉപയോഗിക്കാവുന്ന നിരീക്ഷണങ്ങൾ, റിപ്പോർട്ടിന്റെ പ്രയോജനം എന്നിവ അളക്കാം. ഫലങ്ങൾ അടുത്ത മെച്ചപ്പെടുത്തലിനെയും പഠനത്തെയും നയിക്കും."
   },
   {
-    "en": "Commercial discovery is the next workstream. Customer traction, market size and unit economics are not yet established.",
-    "ml": "വാണിജ്യ സാധ്യത പഠനമാണ് അടുത്ത പ്രവർത്തനം. ഉപഭോക്തൃ നേട്ടവും വിപണി വലുപ്പവും സാമ്പത്തിക കണക്കുകളും സ്ഥാപിച്ചിട്ടില്ല."
+    "en": "Potential impact is a research goal. Clinical benefit and superiority over existing methods require separate evidence.",
+    "ml": "പ്രയോജനം ഗവേഷണലക്ഷ്യമാണ്. ക്ലിനിക്കൽ നേട്ടവും നിലവിലുള്ള രീതികളേക്കാൾ മികവും പ്രത്യേക തെളിവുകളിലൂടെ വിലയിരുത്തണം."
   },
   {
-    "en": "THE PARTNERSHIP",
-    "ml": "പങ്കാളിത്തം"
+    "en": "THE YIP 9.0 NEXT STEP",
+    "ml": "YIP 9.0 / അടുത്ത ഘട്ടം"
   },
   {
     "en": "Shape the next chapter<br>with us.",
@@ -257,7 +257,7 @@ export const COPY=[
     "ml": "നേത്രഗവേഷണ പങ്കാളി, ഫോൺ പരിശോധനയ്ക്കുള്ള സഹായം, ഇൻക്യുബേഷൻ അല്ലെങ്കിൽ പ്രോട്ടോടൈപ്പ് വികസന പിന്തുണ എന്നിവ തേടുന്നു. അടുത്ത ഫലങ്ങൾ: ഫോൺ പ്രകടന റിപ്പോർട്ട്, അവലോകനം ചെയ്ത പഠനപദ്ധതി, ചെലവ് കണക്ക്."
   },
   {
-    "en": "Mentors: Aswathy P & Smitha D Pillai (8137861234) | TKM Centenary Public School, Kollam | YIP 9.0. Meet the team at the YIP pavilion; agree a follow-up channel in person.",
-    "ml": "മെന്റർമാർ: Aswathy P & Smitha D Pillai (8137861234) | TKM Centenary Public School, കൊല്ലം | YIP 9.0. YIP പവലിയനിൽ ടീമിനെ കാണാം; തുടർബന്ധത്തിനുള്ള മാർഗം നേരിട്ട് തീരുമാനിക്കാം."
+    "en": "Mentors: Aswathy P & Smitha D Pillai (8137861234) | TKM Centenary Public School, Kollam | YIP 9.0. Discuss the YIP 9.0 project with the team and agree a next step.",
+    "ml": "മെന്റർമാർ: Aswathy P & Smitha D Pillai (8137861234) | TKM Centenary Public School, കൊല്ലം | YIP 9.0. YIP 9.0 പ്രോജക്റ്റിനെക്കുറിച്ച് ടീമിനോട് സംസാരിച്ച് അടുത്ത നടപടി തീരുമാനിക്കാം."
   }
 ];

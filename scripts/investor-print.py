@@ -54,22 +54,22 @@ def heading(c, title, x, y, width):
 def brief():
     path = out / 'NETRA-SCREEN-investor-brief.pdf'
     c = canvas.Canvas(str(path), pagesize=A4)
-    c.setTitle('NETRA-SCREEN | Research partner and investor brief')
+    c.setTitle('NETRA-SCREEN | YIP 9.0 project brief')
     c.setAuthor('Team MindMesh')
     w,h = A4; m=40; content=w-2*m
     c.setFillColor(HexColor('#2b1e25')); c.rect(0,h-174,w,174,fill=1,stroke=0)
     c.setFillColor(HexColor('#efb396')); c.rect(0,h-174,w,3,fill=1,stroke=0)
     para(c,'NETRA-SCREEN / TEAM MINDMESH',m,h-24,content,10.5,True,HexColor('#efb396'))
     y=para(c,'Eye-movement research.<br/>On your smartphone.',m,h-53,content,27,False,white)
-    para(c,'Android + web research prototypes | KGDTIS 2026 | YIP pavilion',m,y-12,content,10,False,HexColor('#e0c8b8'))
+    para(c,'Android + web research prototypes | YIP 9.0 | Team MindMesh',m,y-12,content,10,False,HexColor('#e0c8b8'))
     y=h-194
     blocks=[
-      ('THE PURPOSE & FIRST USER', 'A guided research workflow using an ordinary smartphone to study children’s eye movement and coordination. First user to explore: ophthalmology researchers. A research institution is a buyer hypothesis; demand and willingness to pay are untested.'),
+      ('THE PROBLEM & OUR CONTRIBUTION', 'Can playful targets make supervised eye-movement observation more accessible? Our YIP 9.0 contribution combines a guided protocol, capture-quality checks, paired-eye plots and English/Malayalam guidance around an existing MediaPipe landmark model.'),
       ('WHAT WORKS TODAY', 'Four guided target paths, capture feedback, local landmark processing and an observation report with explicit export. Camera images are not stored or uploaded. The camera-free walkthrough demonstrates the flow without creating participant eye measurements.'),
       ('DATED ENGINEERING EVIDENCE', f"{evidence['unitTests']['passed']} Node regression tests and {evidence['browserTests']['passed']} Chromium browser tests passed; {len(evidence['viewports'])} emulated viewport sizes checked. Snapshot: {escape(evidence['reviewDate'])}. Controlled fixtures and desktop browser tests verify software behavior; physical-phone and clinical performance remain to be established."),
       ('PROPOSED 90-DAY DELIVERABLES', '<b>Days 1-30:</b> device baseline, repeat-run failures and research-user interviews.<br/><b>Days 31-60:</b> clinician-reviewed study draft and itemised work budget, subject to partner availability.<br/><b>Days 61-90:</b> supervised usability findings and a go/revise decision when required review, consent and oversight are in place; otherwise a readiness-gap assessment.'),
       ('THE CURRENT ASK', '<b>An ophthalmology research partner, device access and incubation or prototype development support.</b> Next outputs: a documented device-performance baseline, a clinician-reviewed study plan and a costed next work package. Funding amount and valuation are not decided.'),
-      ('COMMERCIAL & CLINICAL SCOPE', 'Institutional software with onboarding and support is a model to investigate. Pricing, market size, revenue and signed pilots are not established. Clinical accuracy and pediatric validity are unestablished; the prototype cannot diagnose a condition or determine referrals. The 90-day plan does not promise clinical validation.')
+      ('POTENTIAL IMPACT & VALIDATION', 'An existing smartphone and local processing could make supervised observation easier to access without a dedicated tracking accessory. Measure setup time, usable captures and report usefulness with research users. Clinical accuracy and pediatric validity remain unestablished; the prototype cannot diagnose a condition or determine referrals.')
     ]
     for title,body in blocks:
         y=heading(c,title,m,y,content)
@@ -79,7 +79,7 @@ def brief():
     c.drawString(m,84,'Malavika Basanth / Lavanya Vivek Pillai / Devasree P C')
     c.setFont('Netra',8.2); c.setFillColor(muted)
     c.drawString(m,70,'Mentor: Aswathy P | TKM Centenary Public School, Kollam | YIP 9.0')
-    c.drawString(m,56,'Meet us at the YIP pavilion; agree a follow-up channel in person.')
+    c.drawString(m,56,'Lavanya Vivek Pillai: +91 91675 42273 | YIP 9.0 project enquiries.')
     c.setFillColor(purple); c.drawString(m,42,'mindmesh-netra.web.app/investor.html')
     c.linkURL('https://mindmesh-netra.web.app/investor.html',(m,39,m+255,53),relative=0)
     c.drawImage(str(root/'output/summit/NETRA-SCREEN-partner-QR.png'),w-m-70,18,70,70)

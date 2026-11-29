@@ -11,7 +11,7 @@ try{
   await page.locator('.presenter-avatar-button').click();await fit('#netraGuide','Presenter',width);await page.screenshot({path:`${out}/presenter-${width}x${height}.png`});await page.locator('[data-guide-close]').click();
   await page.locator('#researchSetup').scrollIntoViewIfNeeded();await fit('.session-panel','Setup',width);await page.locator('#langToggleBtn').click();await fit('.home-card','Malayalam home',width);
   for(const selector of ['#btnNavPresentation','#btnNavOtherTests','#langToggleBtn','#audioToggleBtn']){const b=await page.locator(selector).boundingBox();if(b.x<0||b.x+b.width>width+1)throw Error(`Navigation overflow ${selector}/${width}`);}
-  await go('presentation.html');await fit('.pitch-slide.active','Investor slides',width);await page.locator('.guide-launcher').click();await fit('#netraGuide','Slide presenter',width);await page.locator('[data-guide-close]').click();
+  await go('presentation.html');await fit('.pitch-slide.active','YIP overview slides',width);await page.locator('.guide-launcher').click();await fit('#netraGuide','Slide presenter',width);await page.locator('[data-guide-close]').click();
   await go('join.html');await fit('.join-card','QR and sharing',width);await page.screenshot({path:`${out}/qr-${width}x${height}.png`});
   await go('eye-tests.html');await fit('#studio','Rest activities',width);
   await go('about.html');if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1))throw Error(`About overflow ${width}`);checks.push({label:'About',width,fit:true});

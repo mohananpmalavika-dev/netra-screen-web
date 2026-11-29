@@ -1,4 +1,4 @@
-/* KGDTIS 2026 Summit Showcase: Clinical precision edge-AI aesthetic */
+/* YIP 9.0 research prototype: on-device eye-movement observation. */
 .research-app { --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', 'Plus Jakarta Sans', sans-serif; }
 .research-app .top-nav { height: auto; min-height: 80px; padding: 14px max(24px,calc((100vw - 1180px)/2)); background: rgba(10, 14, 26, 0.88); border-bottom: 1px solid var(--line); flex-shrink: 0; gap: 18px; backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
 .research-app .brand { gap: 12px; text-decoration: none; }

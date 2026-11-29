@@ -184,7 +184,7 @@ export function showInstallInstructions(customMessage) {
         <b>To install and use full features:</b><br>
         1. Tap the <b>3 dots menu (⋮ or ⋯)</b> at top/bottom corner.<br>
         2. Tap <b>"Open in Chrome"</b> or <b>"Open in Safari / Default Browser"</b>.<br>
-        3. Tap <b>Install App</b> for 100% offline access at the summit stall.
+        3. Tap <b>Install App</b> for 100% offline access during your YIP 9.0 presentation.
       </div>
       <p lang="ml" style="font-size:12.5px;color:#c0b7db">മുകളിൽ കാണുന്ന 3 കുത്തുകളിൽ (⋮) ടാപ്പ് ചെയ്ത് <b>"Open in Chrome / Safari"</b> നൽകുക.</p>
     `;
@@ -288,10 +288,11 @@ function initPwaUI() {
     }
   });
 
-  // Floating banner on mobile / tablet if not standalone and not dismissed
+  // Presentations keep installation available through the explicit Install app button.
+  // Other pages can opt into a floating banner without obscuring the project story.
   let dismissed = false;
   try { dismissed = sessionStorage.getItem('netra_pwa_banner_dismissed') === '1'; } catch {}
-  if (!isStandalone && !dismissed) {
+  if (document.body.hasAttribute('data-install-banner') && !isStandalone && !dismissed) {
     if (!document.getElementById('pwaFloatingBanner')) {
       const banner = document.createElement('div');
       banner.id = 'pwaFloatingBanner';
@@ -301,7 +302,7 @@ function initPwaUI() {
           <span class="pwa-bar-icon">📲</span>
           <div class="pwa-bar-text">
             <span class="pwa-bar-title">Install NETRA-SCREEN</span>
-            <span class="pwa-bar-sub">Add to home screen for offline stall demo</span>
+            <span class="pwa-bar-sub">Add to home screen for offline YIP access</span>
           </div>
         </div>
         <div class="pwa-bar-actions">

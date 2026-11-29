@@ -5,7 +5,7 @@ const slides=[...document.querySelectorAll('.pitch-slide')], main=document.getEl
 function render(){
  document.documentElement.lang=language;document.body.classList.toggle('lang-ml',language==='ml');
  document.querySelectorAll('[data-pitch]').forEach(el=>{el.innerHTML=COPY[Number(el.dataset.pitch)][language];});
- document.getElementById('overviewTitle').textContent=language==='en'?'NETRA-SCREEN · Investor overview':'NETRA-SCREEN · ആശയവും ഗവേഷണവും';
+ document.getElementById('overviewTitle').textContent=language==='en'?'NETRA-SCREEN · YIP 9.0 overview':'NETRA-SCREEN · ആശയവും ഗവേഷണവും';
  document.getElementById('presentationLang').textContent=language==='en'?'മലയാളം':'English';
  document.getElementById('btnModeReport').textContent=report?(language==='en'?'Slide view':'സ്ലൈഡ് കാഴ്ച'):(language==='en'?'Read all slides':'എല്ലാ സ്ലൈഡുകളും');
  document.getElementById('btnModeReport').setAttribute('aria-pressed',String(report));

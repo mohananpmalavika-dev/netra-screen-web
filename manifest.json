@@ -1,12 +1,12 @@
 {
-  "name": "NETRA-SCREEN · YIP Research",
+  "name": "NETRA-SCREEN · YIP 9.0",
   "short_name": "NetraScreen",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#160e12",
   "theme_color": "#160e12",
   "orientation": "portrait",
-  "description": "YIP research on visual attention, iris movement and fixation, alongside camera-free rest exercises.",
+  "description": "Team MindMesh’s YIP 9.0 project: guided eye-movement research, local processing and English/Malayalam support.",
   "icons": [
     {
       "src": "icons/icon-192.png",

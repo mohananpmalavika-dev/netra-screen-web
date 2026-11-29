@@ -5,8 +5,8 @@ if(header&&!document.querySelector('.page-navigation')){
   ['index.html','Project overview','പ്രോജക്റ്റ് പരിചയം'],
   ['index.html#researchSetup','Working model','പ്രവർത്തിക്കുന്ന മാതൃക'],
   ['yip-pitch.html','YIP project pitch','YIP പ്രോജക്റ്റ് പിച്ച്'],
-  ['investor.html','Investor pack','നിക്ഷേപകർക്കായി'],
-  ['presentation.html','Investor slides','അവതരണം'],
+  ['investor.html','Project evidence','നിക്ഷേപകർക്കായി'],
+  ['presentation.html','YIP overview slides','അവതരണം'],
   ['join.html','QR & sharing','QR / പങ്കിടൽ'],
   ['eye-tests.html','Eye rest','കണ്ണുകൾക്ക് വിശ്രമം'],
   ['about.html','About & privacy','വിവരങ്ങളും സ്വകാര്യതയും']
