@@ -231,8 +231,8 @@ export const KNOWLEDGE = [
       "ml": "ആരാണ് ഇത് നിർമ്മിച്ചത്?"
     },
     "a": {
-      "en": "Team MindMesh: Malavika Basanth, Lavanya Vivek Pillai (+91 91675 42273, pillaivlavanya@gmail.com) and Devasree P C, mentored by Aswathy P & Smitha D Pillai (8137861234) at TKM Centenary Public School, Kollam. The project is part of YIP 9.0.",
-      "ml": "കൊല്ലം TKM Centenary Public School-ലെ Malavika Basanth, Lavanya Vivek Pillai (91675 42273, pillaivlavanya@gmail.com), Devasree P C എന്നിവരുടെ Team MindMesh ആണ്. മാർഗനിർദേശം Aswathy P & Smitha D Pillai (8137861234). YIP 9.0 പദ്ധതിയുടെ ഭാഗമാണ്."
+      "en": "Team MindMesh: Malavika Basanth, Lavanya Vivek Pillai (+91 91675 42273, pillaivlavanya@gmail.com) and Devasree P C, mentored by Aswathy P & Smitha D Pillai (8137861234) at TKM Centenary Public School, Kollam. The project is part of YIP 9.0 (Idea ID: 2024060).",
+      "ml": "കൊല്ലം TKM Centenary Public School-ലെ Malavika Basanth, Lavanya Vivek Pillai (91675 42273, pillaivlavanya@gmail.com), Devasree P C എന്നിവരുടെ Team MindMesh ആണ്. മാർഗനിർദേശം Aswathy P & Smitha D Pillai (8137861234). YIP 9.0 (Idea ID: 2024060) പദ്ധതിയുടെ ഭാഗമാണ്."
     },
     "terms": [
       "team",
